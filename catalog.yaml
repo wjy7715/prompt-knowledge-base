@@ -1,0 +1,89 @@
+schema_version: 1
+knowledge_base:
+  name: 提示词知识库
+  language: zh-CN
+  root: D:\prompt-knowledge-base
+  updated_at: 2026-07-16
+
+categories:
+  - 通用
+  - 写作
+  - 编程
+  - 图片生成
+  - 视频生成
+  - 数据分析
+  - 办公自动化
+  - 智能体
+
+status_values:
+  - draft
+  - tested
+  - verified
+  - deprecated
+
+prompts:
+  - id: general-structured-task-001
+    title: 结构化任务助手
+    category: 通用
+    path: prompts/通用/结构化任务助手.md
+    tags: [角色设定, 任务拆解, 结构化输出]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: writing-professional-article-001
+    title: 专业文章写作
+    category: 写作
+    path: prompts/写作/专业文章写作.md
+    tags: [文章, 写作, 改写, 内容创作]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: coding-code-review-001
+    title: 专业代码审查
+    category: 编程
+    path: prompts/编程/专业代码审查.md
+    tags: [代码审查, 正确性, 安全, 性能, 测试]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: image-commercial-generation-001
+    title: 商业图片生成
+    category: 图片生成
+    path: prompts/图片生成/商业图片生成.md
+    tags: [图片生成, 商业视觉, 构图, 摄影]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: video-storyboard-001
+    title: 短视频分镜生成
+    category: 视频生成
+    path: prompts/视频生成/短视频分镜生成.md
+    tags: [视频, 分镜, 运镜, 短视频]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: data-structured-analysis-001
+    title: 结构化数据分析
+    category: 数据分析
+    path: prompts/数据分析/结构化数据分析.md
+    tags: [数据分析, 指标, 异常, 洞察]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: office-meeting-minutes-001
+    title: 会议纪要整理
+    category: 办公自动化
+    path: prompts/办公自动化/会议纪要整理.md
+    tags: [会议纪要, 行动项, 决策, 办公]
+    status: draft
+    quality_score: null
+    version: "1.0"
+  - id: agent-tool-task-001
+    title: 工具型任务智能体
+    category: 智能体
+    path: prompts/智能体/工具型任务智能体.md
+    tags: [智能体, 工具调用, 规划, 验证]
+    status: draft
+    quality_score: null
+    version: "1.0"
+
